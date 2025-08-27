@@ -1,0 +1,14 @@
+{
+  "name": "Ollama + .NET",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "dotnet-client",
+  "workspaceFolder": "/app",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csharp",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  }
+}
